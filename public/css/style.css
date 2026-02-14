@@ -1,0 +1,108 @@
+:root {
+  --slate-300-color: hsl(212, 45%, 89%);
+  --slate-500-color: hsl(216, 15%, 48%);
+  --slate-900-color: hsl(218, 44%, 22%);
+  --white-color: hsl(0, 0%, 100%);
+  --black-color: hsl(0, 0%, 0%);
+  --blue-950-color: hsl(217, 54%, 11%);
+  --blue-900-color: hsl(216, 50%, 16%);
+  --blue-800-color: hsl(215, 32%, 27%);
+  --blue-500-color: hsl(215, 51%, 70%);
+  --cyan-400-color: hsl(178, 1000%, 50%);
+
+  --spacing-300: 1.5rem;
+  --spacing-500: 2.5rem;
+  --letter-spacing-0: 0px;
+
+  --line-height-125: 125%;
+  --line-height-145: 145%;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  display: grid;
+  place-items: center; /*Aligne horizontalement et verticalement (uniquemnet pour display: grid) */
+  min-width: 320px; /* Sécurité pour très petit écran */
+  margin-inline: auto;
+  background: var(--blue-950-color);
+}
+
+main {
+  background: var(--blue-900-color);
+  max-width: 350px;
+  padding: var(--spacing-300);
+  border-radius: 10px;
+}
+
+main > figure > img {
+  border-radius: 10px;
+  overflow: hidden;
+  margin-block: 0 var(--spacing-300);
+}
+
+main {
+  text-align: left;
+}
+
+figcaption {
+  margin-block: 0 var(--spacing-300);
+}
+
+.white {
+  color: var(--white-color);
+}
+
+.blue-500 {
+  color: var(--blue-500-color);
+}
+
+.cyan {
+  color: var(--cyan-400-color);
+}
+
+main > p {
+  margin-block: var(--spacing-300);
+}
+
+main > section {
+}
+
+.info {
+  display: flex;
+  margin-block: var(--spacing-300);
+
+  justify-content: space-between;
+}
+
+.info-container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-block: 0;
+}
+
+main > section > div {
+}
+
+hr {
+  border: none;
+  border-top: 1px solid var(--blue-800-color);
+}
+
+hr + section {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 1.5rem;
+  padding-block: var(--spacing-300) 0;
+}
+
+hr + section img {
+  width: 33px;
+  height: 33px;
+  border: 2px solid white;
+  border-radius: 50%;
+}

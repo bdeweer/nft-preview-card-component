@@ -1,0 +1,35 @@
+@font-face {
+  font-family: "Outfit";
+  src: url("./assets/fonts/Outfit-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+.text-preset-1 {
+  font-family: "Outfit", serif;
+  font-size: 22px;
+  line-height: var(--line-height-125);
+  letter-spacing: var(--letter-spacing-0);
+  font-weight: 600;
+}
+
+.text-preset-2 {
+  font-family: "Outfit", sans-serif;
+  font-size: 18px;
+  line-height: var(--line-height-125);
+  letter-spacing: var(--letter-spacing-0);
+  font-weight: 300;
+}
+
+.text-preset-3 {
+  font-family: "Outfit", sans-serif;
+  font-size: 16px;
+  line-height: var(--line-height-125);
+  letter-spacing: var(--letter-spacing-0);
+  font-weight: 600;
+}
+
+.text-preset-3 regular {
+  font-weight: 400;
+}
